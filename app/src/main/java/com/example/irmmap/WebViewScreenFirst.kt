@@ -59,7 +59,7 @@ fun WebViewScreenFirst() {
     Column(modifier = Modifier.fillMaxSize()) {
         // Top Bar
         TopAppBar(
-            title = { Text("IRM Map") },
+            title = { Text("IR Map") },
             actions = {
                 // Refresh button
                 IconButton(onClick = {
